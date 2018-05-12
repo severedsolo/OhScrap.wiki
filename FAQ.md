@@ -1,7 +1,7 @@
 ### **FAQ**
 
 **Q: How often does Oh Scrap! "roll" for failures?**  
-**A:** Any time the Start() or OnLaunch() events happen. In practice this means:
+**A:** Any time the Start() or OnLaunch() events happen, or when your vessel gets above 1 m/s (if it doesn't stage, ie rovers). In practice this means:
 * When you activate your first engine on the pad.
 * When you switch to the vessel, or it moves into physics range.
 * If you stage after switching back to the vessel (thats probably a KSP bug, because OnLaunch probably shouldn't fire then, but it does).
